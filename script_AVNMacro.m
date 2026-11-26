@@ -2,7 +2,7 @@ close all
 clear
 clc
 perStim=[0,450,550];
-for i=1:1
+for i=2:3
     flag_perstim=1;
 
     mainAVNMacro(perStim(i))
@@ -42,7 +42,7 @@ function mainAVNMacro(pst)
     i_stim_PulseDuration	=1;   % msecond (in stim_mode)
     i_stim_Start 			= 0;   % msecond (in stim_mode)
     i_stim_frequency 		=bpm_stim;   % beat per_minut (in stim_mode)
-    stim_flag 	=0;
+    stim_flag 	=1;
     stim_flagM=0;
     % if sim==200
     % stim_flag 				=0;   % dimensionless (in stim_mode)

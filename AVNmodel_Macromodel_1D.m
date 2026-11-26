@@ -751,8 +751,8 @@ end
     diff_x = (P_inf-P)/tau_P;
     dY(50*cell-31) =diff_x;%( P, diff_x, time_step,  solve_method);
 
-    i_f_Na = 0.3833*gh*P*(V-E_K);  %pA/pF
-    i_f_K  = 0.3833*gh*P*(V-E_Na); %pA/pF
+    i_f_Na = 0.3833*gh*P*(V-E_Na);  %pA/pF
+    i_f_K  = 0.3833*gh*P*(V-E_K); %pA/pF
     i_f = (i_f_Na+i_f_K)*if_block; %pA/pF
 
     %% sodium_background_current

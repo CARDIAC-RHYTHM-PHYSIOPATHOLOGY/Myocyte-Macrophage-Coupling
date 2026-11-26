@@ -605,8 +605,8 @@ P_inf    = 1/(1+exp((V+97)/20));
 tau_P    = 1.505./(exp(-0.0119*(V+590.3+14))+exp((V-55+14)/10)); %ms
 dY(20,1) = (P_inf-P)/tau_P;
 
-i_f_Na = 0.3833*gh*P*(V-E_K);  %pA/pF
-i_f_K  = 0.3833*gh*P*(V-E_Na); %pA/pF
+i_f_Na = 0.3833*gh*P*(V-E_Na);  %pA/pF
+i_f_K  = 0.3833*gh*P*(V-E_K); %pA/pF
 i_f = (i_f_Na+i_f_K)*if_block; %pA/pF
 
 %% sodium_background_current
